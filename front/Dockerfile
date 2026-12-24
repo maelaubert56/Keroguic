@@ -2,7 +2,7 @@
 FROM node:20-alpine AS builder
 
 # Installer pnpm
-RUN npm install -g pnpm
+RUN npm install -g pnpm@10.33.2
 
 WORKDIR /app
 
