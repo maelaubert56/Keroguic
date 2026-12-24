@@ -2,7 +2,7 @@
 FROM node:20-alpine AS base
 
 # Installer pnpm
-RUN npm install -g pnpm
+RUN npm install -g pnpm@10.33.2
 
 # Étape de build
 FROM base AS builder
