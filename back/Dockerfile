@@ -2,7 +2,7 @@
 FROM node:20-alpine AS base
 
 # Installer pnpm
-RUN npm install -g pnpm
+RUN npm install -g pnpm@10.33.2
 
 # Étape de build
 FROM base AS builder
@@ -10,7 +10,7 @@ FROM base AS builder
 WORKDIR /app
 
 # Copier les fichiers de dépendances
-COPY package.json pnpm-lock.yaml ./
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 COPY prisma ./prisma/
 
 # Installer les dépendances
